@@ -1,0 +1,14 @@
+Desktop
+└── user
+    └── AerospaceApp
+        ├── app.py
+        ├── pages
+        │   ├── 1_직업소개.py
+        │   ├── 2_하는일.py
+        │   ├── 3_필요한역량.py
+        │   ├── 4_관련학과.py
+        │   └── 5_퀴즈.py
+        └── images
+            ├── rocket.jpg
+            ├── airplane.jpg
+            └── satellite.jpg
